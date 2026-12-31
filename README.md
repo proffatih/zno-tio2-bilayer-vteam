@@ -4,7 +4,7 @@ This repository contains the code that generates every figure and table in
 
 > Fatih Gül, *Simulation-Driven Comparison of ZnO, TiO₂, and ZnO/TiO₂ Bilayer Memristive
 > Switching for Nanoscale Resistive Devices*, Journal of NanoScience in Advanced Materials
-> (2026), in press.
+> 5(2), 55–64 (2026). https://doi.org/10.5281/zenodo.25206099
 
 The study is purely computational. A single phenomenological compact model (VTEAM;
 Kvatinsky et al., IEEE TCAS-II 62(8), 786–790, 2015, doi:10.1109/TCSII.2015.2433536) with a
