@@ -51,3 +51,28 @@ ORCID [0000-0001-5072-2122](https://orcid.org/0000-0001-5072-2122)
 ## Licence
 
 MIT (see `LICENSE`).
+
+## How to cite
+
+If you use this repository, please cite the article:
+
+> Gül, F. (2026). Simulation-Driven Comparison of ZnO, TiO2, and ZnO/TiO2 Bilayer Memristive Switching for Nanoscale Resistive Devices. Journal of NanoScience in Advanced Materials, 5(2), 55–64. https://doi.org/10.5281/zenodo.25206099
+
+BibTeX:
+
+```bibtex
+@article{Gul2026SimulationDriven,
+  author  = {G\"{u}l, Fatih},
+  title   = {Simulation-Driven Comparison of ZnO, TiO2, and ZnO/TiO2 Bilayer Memristive Switching for Nanoscale Resistive Devices},
+  journal = {Journal of NanoScience in Advanced Materials},
+  volume  = {5},
+  number  = {2},
+  pages   = {55--64},
+  year    = {2026},
+  doi     = {10.5281/zenodo.25206099},
+  url     = {https://doi.org/10.5281/zenodo.25206099}
+}
+```
+
+A `CITATION.cff` file is included, so GitHub's "Cite this repository" button produces the
+same reference.

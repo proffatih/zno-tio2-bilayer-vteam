@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or these materials, please cite the article below."
+title: "Simulation-Driven Comparison of ZnO, TiO2, and ZnO/TiO2 Bilayer Memristive Switching for Nanoscale Resistive Devices"
+type: software
+authors:
+  - family-names: "Gül"
+    given-names: "Fatih"
+license: MIT
+repository-code: "https://github.com/proffatih/zno-tio2-bilayer-vteam"
+preferred-citation:
+  type: article
+  title: "Simulation-Driven Comparison of ZnO, TiO2, and ZnO/TiO2 Bilayer Memristive Switching for Nanoscale Resistive Devices"
+  authors:
+    - family-names: "Gül"
+      given-names: "Fatih"
+  journal: "Journal of NanoScience in Advanced Materials"
+  volume: 5
+  issue: 2
+  start: "55"
+  end: "64"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25206099"
+  url: "https://doi.org/10.5281/zenodo.25206099"
+  issn: "2979-9554"
+  publisher:
+    name: "Journal of NanoScience in Advanced Materials"
